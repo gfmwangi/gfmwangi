@@ -80,10 +80,6 @@ A collaborative hostel management system. My contribution focused on the hostel 
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=gfmwangi&bg_color=0d1117&color=c9d1d9&line=39d353&point=30a14e&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
-### Contribution Snake
-
-<img src="https://raw.githubusercontent.com/gfmwangi/gfmwangi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated green contribution snake" />
-
 </div>
 
 
