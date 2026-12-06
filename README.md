@@ -68,7 +68,6 @@ A collaborative hostel management system. My contribution focused on the hostel 
 
 **Focus:** React, frontend architecture, form validation and API integration.
 
-## GitHub Activity
 
 
 ## GitHub Activity
@@ -114,11 +113,3 @@ I'm always interested in connecting with developers, collaborating on innovative
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0D5F3B&height=100&section=footer" width="100%" />
 </div>
 
-
-## Buy Me a Coffee
-
-If you find my work useful or would like to support my learning and development, I'd be grateful for your encouragement. A PayPal support option will be added here once my public payment link is ready.
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" width="100%" />
-</div>
