@@ -70,25 +70,50 @@ A collaborative hostel management system. My contribution focused on the hostel 
 
 ## GitHub Activity
 
+
+## GitHub Activity
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gfmwangi&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" height="165" alt="GitHub statistics" />
-<img src="https://streak-stats.demolab.com?user=gfmwangi&theme=tokyonight&hide_border=true&ring=9B7EDE&fire=B69AF2&currStreakLabel=9B7EDE" height="165" alt="GitHub contribution streak statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=gfmwangi&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&title_color=39d353&icon_color=39d353" height="165" alt="GitHub statistics" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gfmwangi&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://streak-stats.demolab.com?user=gfmwangi&theme=github-dark&hide_border=true&ring=39d353&fire=30a14e&currStreakLabel=39d353&sideLabels=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" height="165" alt="GitHub contribution streak statistics" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=gfmwangi&bg_color=0d1117&color=c9d1d9&line=39d353&point=30a14e&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 ### Contribution Snake
 
-<img src="https://raw.githubusercontent.com/gfmwangi/gfmwangi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated purple snake moving across the GitHub contribution graph" />
+<img src="https://raw.githubusercontent.com/gfmwangi/gfmwangi/output/github-contribution-grid-snake.svg" width="100%" alt="Animated green contribution snake" />
 
 </div>
 
+
+
 ## Let's Connect
 
-I'm always happy to connect with fellow developers, learn from others and explore opportunities to build useful software.
+I'm always interested in connecting with developers, collaborating on innovative projects, and contributing to meaningful software solutions.
 
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/faith-mwangi-a474b4329/)
-- **Portfolio:** Coming soon
+<div align="center">
+
+<a href="https://www.linkedin.com/in/faith-mwangi-a474b4329/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="YOUR_PORTFOLIO_URL">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-238636?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+</a>
+
+<br/><br/>
+
+**Build. Learn. Improve. Repeat.**
+
+*Developing software with purpose.*
+
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D5F3B&height=100&section=footer" width="100%" />
+</div>
+
 
 ## Buy Me a Coffee
 
